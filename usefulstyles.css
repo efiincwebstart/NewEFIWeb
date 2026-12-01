@@ -88,6 +88,14 @@ body {
 
 }
 
+.headertxt2 {
+  color:rgb(255, 255, 255);
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 3.5vw;
+  font-weight: 350;
+}
+
 .btntext {
   color:#0009b8;
   font-family: "Montserrat", sans-serif;
