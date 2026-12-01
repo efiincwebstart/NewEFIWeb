@@ -20,6 +20,11 @@
   width: 100%;
 }
 
+.hero2 {
+  position: relative;
+  width: 100%;
+}
+
 .hero::before {
   content: "";
   position: absolute;
@@ -27,6 +32,14 @@
   z-index: 1;
   pointer-events: none;
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent 83%);
+}
+
+.hero2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
 }
 
 .firstImg {
@@ -163,6 +176,13 @@
 <p style="clear:both;"><br><br></p>
 
 <!-- Request Button -->
+
+<section class="hero2">
+  <img class="firstImg" src="example169.jpg" alt="Furniture showroom"/>
+  <div class="hero-content">
+    
+    <p>bello</p>
+  </div>
 
 <p class="headertxt" style="text-align: center;">Ready to Transform Your Space?<br>Request a free Quote now:</p>
 <!-- <hr width="75%"> -->
