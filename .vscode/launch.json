@@ -4,6 +4,7 @@
     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
+        
 
 
         {
@@ -11,6 +12,14 @@
             "request": "launch",
             "name": "Open index.html HIZEN",
             "file": "C:\\Users\\hizen\\Documents\\GitHub\\NewEFIWeb\\index.html"
+
+        },
+
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open services.html",
+            "file": "C:\\Users\\efi_i\\OneDrive\\Documents\\GitHub\\NewEFIWeb\\services.html"
 
         },
         

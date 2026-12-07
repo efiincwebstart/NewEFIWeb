@@ -4,7 +4,9 @@ Logo Color: #141ffa
 OG Text Color: #030dc6
 Secondary Text Color: #323cff
 First Button Color: #0009af
+Golden color:#eebe00;
 Secondary BG Color: rgb(174, 211, 243)
+Tertiary BG Color: rgb(174, 211, 243)
 
 */
 
@@ -93,6 +95,15 @@ hr {
   text-transform: uppercase;
 
 }
+.headertxtw {
+  color:rgb(255, 255, 255);
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 3.7vw;
+  font-weight: 450;
+  text-transform: uppercase;
+
+}
 
 .headertxt2 {
   color:rgb(255, 255, 255);
@@ -113,6 +124,17 @@ hr {
 
 }
 
+.headertxtbigw {
+  color:rgb(255, 255, 255);
+  text-align:center;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 5.5vw;
+  font-weight: 450;
+  text-transform: uppercase;
+
+}
+
 .btntext {
   color:#0009af;
   font-family: "Montserrat", sans-serif;
@@ -124,6 +146,14 @@ hr {
 
 .normtxt {
   color:rgb(15, 13, 20);
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 1.5vw;
+  font-weight: 260;
+}
+
+.normtxtw {
+  color:rgb(255, 255, 255);
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-size: 1.5vw;
