@@ -6,12 +6,35 @@
     "configurations": [
         
 
-
         {
             "type": "chrome",
             "request": "launch",
             "name": "Open index.html HIZEN",
             "file": "C:\\Users\\hizen\\Documents\\GitHub\\NewEFIWeb\\index.html"
+
+        },
+
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open quotes.html",
+            "file": "C:\\Users\\efi_i\\OneDrive\\Documents\\GitHub\\NewEFIWeb\\quotes.html"
+
+        },
+
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open projects.html",
+            "file": "C:\\Users\\efi_i\\OneDrive\\Documents\\GitHub\\NewEFIWeb\\projects.html"
+
+        },
+
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open contact.html",
+            "file": "C:\\Users\\efi_i\\OneDrive\\Documents\\GitHub\\NewEFIWeb\\contact.html"
 
         },
 
